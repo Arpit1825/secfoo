@@ -1,6 +1,6 @@
 # secfoo contributor leaderboard
 
-_Updated 2026-12-01 02:10:25 UTC by [`leaderboard.yml`](https://github.com/Arpit1825/secfoo/blob/main/.github/workflows/leaderboard.yml). Generated file; edits here are overwritten._
+_Updated 2026-12-02 02:37:41 UTC by [`leaderboard.yml`](https://github.com/Arpit1825/secfoo/blob/main/.github/workflows/leaderboard.yml). Generated file; edits here are overwritten._
 
 ## Standings
 
